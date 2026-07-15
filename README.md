@@ -1,0 +1,2 @@
+# game-genre-diagnosis
+
